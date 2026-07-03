@@ -1,0 +1,22 @@
+body{
+    background-color: black;
+    color: white;
+}
+
+.otp-box-container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.otp-box-list{
+    display: flex;
+}
+.otp-box{
+    width: 20px;
+    margin-right: 5px;
+    text-align: center;
+    box-shadow: 1px 1px 1px 1px teal;
+    border: none;
+    border-radius: 5px;
+}
